@@ -1,0 +1,26 @@
+{
+  "name": "fsm-control-extension",
+  "displayName": "FSM Control",
+  "description": "Foxglove extension for Unitree robot FSM state machine visualization and control",
+  "publisher": "jg",
+  "homepage": "",
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "./dist/extension.js",
+  "keywords": [],
+  "scripts": {
+    "build": "foxglove-extension build",
+    "pretest": "foxglove-extension build",
+    "local-install": "foxglove-extension install",
+    "package": "foxglove-extension package"
+  },
+  "devDependencies": {
+    "@foxglove/extension": "^2.48.0",
+    "create-foxglove-extension": "^1.3.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "typescript": "^5.3.0"
+  }
+}
